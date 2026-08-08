@@ -1,0 +1,11 @@
+[init]
+    defaultBranch = main
+[pull]
+    rebase = false
+[fetch]
+    prune = true
+[color]
+    ui = auto
+[core]
+    editor = nano
+    autocrlf = input

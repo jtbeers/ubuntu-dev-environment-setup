@@ -1,0 +1,36 @@
+# ==============================================================================
+# UBUNTU DEV ENVIRONMENT ALIASES
+# Automatically loaded by ~/.bashrc / ~/.bash_aliases
+# ==============================================================================
+
+# Navigation & Directory Listing
+alias ls='ls --color=auto'
+alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+alias ..='cd ..'
+alias ...='cd ../..'
+
+# Safety Guardrails
+alias rm='rm -i'
+alias cp='cp -i'
+alias mv='mv -i'
+
+# Useful Dev & System Shortcuts
+alias ports='netstat -tulanp 2>/dev/null || ss -tulpn'
+alias myip='curl -s https://ifconfig.me && echo ""'
+alias reload='source ~/.bashrc && echo "Bash settings reloaded."'
+
+# Git Shortcuts
+alias gs='git status'
+alias ga='git add'
+alias gc='git commit'
+alias gp='git push'
+alias gl='git log --oneline --graph --decorate -n 15'
+alias gd='git diff'
+
+# Optimizer Suite Shortcuts
+alias sysinspect='sys-inspect'
+alias sysclean='sys-clean'
+alias sysoptimize='sys-optimize'
+alias sysmonitor='sys-monitor'
